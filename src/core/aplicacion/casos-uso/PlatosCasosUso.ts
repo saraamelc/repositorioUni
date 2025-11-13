@@ -10,7 +10,7 @@ export class PlatosCasosUso {
 
   async obtenerPlatoPorId(idPlato: string): Promise<IPlato | null> {
     const platoObtenido = await this.platosRepositorio.obtenerPlatoPorId(idPlato);
-    console.log(platoObtenido);
+    //console.log(platoObtenido);
     return platoObtenido;
   }
 
@@ -29,7 +29,7 @@ export class PlatosCasosUso {
 
 
 
-  
+
   async eliminarPlato(idPlato: string): Promise<void> {
     await this.platosRepositorio.eliminarPlato(idPlato);
   }
