@@ -1,0 +1,22 @@
+meta {
+  name: Eliminar orden
+  type: http
+  seq: 6
+}
+
+delete {
+  url: http://127.0.0.1:3000/api/platos/3194beb0-4b91-4e50-a6de-44670bac5e2f
+  body: json
+  auth: inherit
+}
+
+body:json {
+  { 
+    "nuevoIngrediente": "Papas fritas" 
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,22 @@
+meta {
+  name: Actualizar orden
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://127.0.0.1:3000/api/platos/e90540e8-6407-498d-8f3f-3ce41b358169
+  body: json
+  auth: inherit
+}
+
+body:json {
+  { 
+    "ingredienteAdicional": "Papas fritas" 
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
