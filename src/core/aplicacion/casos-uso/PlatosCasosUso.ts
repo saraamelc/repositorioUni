@@ -27,6 +27,9 @@ export class PlatosCasosUso {
     return platoActualizado || null;
   }
 
+
+
+  
   async eliminarPlato(idPlato: string): Promise<void> {
     await this.platosRepositorio.eliminarPlato(idPlato);
   }
